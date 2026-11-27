@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emb-portfolio-uoymedia.vercel.app/sitemap.xml

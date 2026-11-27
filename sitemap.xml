@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://emb-portfolio-uoymedia.vercel.app/</loc>
+    <lastmod>2026-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://emb-portfolio-uoymedia.vercel.app/og-image.png</image:loc>
+      <image:title>Portfolio EMB Designer Lại Minh Thắng — Mẫu Thêu Vi Tính UOYmedia</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://emb-portfolio-uoymedia.vercel.app/samples/04_uoy_media.png</image:loc>
+      <image:title>Mẫu thêu Logo UOYmedia — Be You- Be Yourself (.DST / .PES)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://emb-portfolio-uoymedia.vercel.app/samples/01_gau_donut.png</image:loc>
+      <image:title>Mẫu thêu Mascot Gấu Trắng Ăn Donut 7 màu (.DST / .PES)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://emb-portfolio-uoymedia.vercel.app/samples/02_meo_banh_ca.png</image:loc>
+      <image:title>Mẫu thêu Mèo Xám Ôm Bánh Cá Taiyaki 5 màu (.DST / .PES)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://emb-portfolio-uoymedia.vercel.app/samples/03_meo_oh_hi.png</image:loc>
+      <image:title>Mẫu thêu Mèo Tam Thể Oh, Hi! Pocket Peek (.DST / .PES)</image:title>
+    </image:image>
+  </url>
+</urlset>
