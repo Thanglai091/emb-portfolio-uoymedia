@@ -234,7 +234,7 @@
   let totalEvents = 0;
   let currentStep = 0;
   let playing = true;
-  let speedIdx = 1;
+  let speedIdx = 0;
   const SPEEDS = [1, 4, 10];
   let viewMode = '3d'; // '3d' | 'cad'
   let fabricBg = '#F7F5F0';
